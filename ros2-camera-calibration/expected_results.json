@@ -1,0 +1,81 @@
+{
+  "scope": "synthetic known-parameter validation; no calibration fitting or hardware test",
+  "point_count": 6,
+  "reprojection_rms_px": 0.0,
+  "maximum_base_error_m": 0.0,
+  "points": [
+    {
+      "id": "center",
+      "pixel_px": [
+        320.0,
+        240.0
+      ],
+      "base_point_m": [
+        2.2,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "right",
+      "pixel_px": [
+        370.0,
+        240.0
+      ],
+      "base_point_m": [
+        2.2,
+        -0.2,
+        0.5
+      ]
+    },
+    {
+      "id": "down",
+      "pixel_px": [
+        320.0,
+        265.0
+      ],
+      "base_point_m": [
+        2.2,
+        0.0,
+        0.4
+      ]
+    },
+    {
+      "id": "upper_left",
+      "pixel_px": [
+        220.0,
+        190.0
+      ],
+      "base_point_m": [
+        1.7,
+        0.3,
+        0.65
+      ]
+    },
+    {
+      "id": "near",
+      "pixel_px": [
+        370.0,
+        215.0
+      ],
+      "base_point_m": [
+        1.2,
+        -0.1,
+        0.55
+      ]
+    },
+    {
+      "id": "far",
+      "pixel_px": [
+        270.0,
+        265.0
+      ],
+      "base_point_m": [
+        4.2,
+        0.4,
+        0.3
+      ]
+    }
+  ],
+  "deliberate_cx_plus_5_px_rms": 5.0
+}

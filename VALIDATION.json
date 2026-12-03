@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-03T15:21:12.862149+00:00",
+  "python": "3.13.5",
+  "command": "python3 verify_examples.py",
+  "status": "passed",
+  "test_count": 54,
+  "suites": {
+    "camera_geometry": 10,
+    "capture_point": 8,
+    "sensor_fusion": 8,
+    "pid_mpc": 9,
+    "architecture_policy_and_static_structure": 19
+  },
+  "scope": "Standard-library numerical and policy checks plus static ROS package/launch inspection. No ROS runtime, colcon build, DDS communication, physical robot, hardware or measured real-time benchmark.",
+  "reproducibility": "Camera known-answer replay, PID/MPC scenario replay and ROS policy scenario checked; ZIP content checked against original package sources.",
+  "license": "MIT for original repository contents; third-party sources only linked."
+}

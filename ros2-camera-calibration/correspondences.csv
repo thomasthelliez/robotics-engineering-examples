@@ -1,0 +1,7 @@
+id,x_optical_m,y_optical_m,z_optical_m,u_expected_px,v_expected_px,x_base_expected_m,y_base_expected_m,z_base_expected_m
+center,0,0,2,320,240,2.2,0,0.5
+right,0.2,0,2,370,240,2.2,-0.2,0.5
+down,0,0.1,2,320,265,2.2,0,0.4
+upper_left,-0.3,-0.15,1.5,220,190,1.7,0.3,0.65
+near,0.1,-0.05,1,370,215,1.2,-0.1,0.55
+far,-0.4,0.2,4,270,265,4.2,0.4,0.3

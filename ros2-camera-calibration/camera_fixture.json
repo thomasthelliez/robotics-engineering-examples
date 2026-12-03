@@ -1,0 +1,21 @@
+{
+  "scope": "Synthetic monocular fixture, not a calibration result or a serialized ROS message",
+  "camera_info": {
+    "header": {"frame_id": "camera_optical_frame"},
+    "width": 640,
+    "height": 480,
+    "distortion_model": "plumb_bob",
+    "d": [0, 0, 0, 0, 0],
+    "k": [500, 0, 320, 0, 500, 240, 0, 0, 1],
+    "r": [1, 0, 0, 0, 1, 0, 0, 0, 1],
+    "p": [500, 0, 320, 0, 0, 500, 240, 0, 0, 0, 1, 0]
+  },
+  "transform": {
+    "source_frame": "camera_optical_frame",
+    "target_frame": "base_link",
+    "definition": "p_base = rotation_base_from_optical * p_optical + translation_base_m",
+    "rotation_base_from_optical": [[0, 0, 1], [-1, 0, 0], [0, -1, 0]],
+    "translation_base_m": [0.2, 0, 0.5],
+    "mount_assumption": "camera_link axes parallel to base_link; optical and camera_link origins coincide"
+  }
+}

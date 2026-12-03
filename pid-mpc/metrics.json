@@ -1,0 +1,48 @@
+{
+  "command_limit_m_s2": 1.0,
+  "duration_s": 18.0,
+  "intervals": 180,
+  "metrics": {
+    "mpc": {
+      "command_rms_m_s2": 0.5175606761934269,
+      "final_signed_error_m": -6.101140475955891e-05,
+      "integral_absolute_error_m_s": 3.8853149566090788,
+      "maximum_absolute_command_m_s2": 1.0,
+      "position_rmse_m": 0.4394954021085341,
+      "saturated_intervals": 33
+    },
+    "pid": {
+      "command_rms_m_s2": 0.5030586229589422,
+      "final_signed_error_m": 0.018019047352103468,
+      "integral_absolute_error_m_s": 4.190768405014223,
+      "maximum_absolute_command_m_s2": 1.0,
+      "position_rmse_m": 0.4501213618548005,
+      "saturated_intervals": 27
+    },
+    "solver": {
+      "all_qps_converged": true,
+      "maximum_kkt_residual": 9.983433152220555e-09,
+      "maximum_sweeps": 248
+    }
+  },
+  "model": "synthetic zero-order-hold double integrator; full-state observation",
+  "mpc": {
+    "command_weight": 0.2,
+    "disturbance_estimator": false,
+    "horizon_steps": 20,
+    "kkt_tolerance": 1e-08,
+    "max_sweeps": 3000,
+    "position_weight": 8.0,
+    "preview": false,
+    "solver": "cyclic coordinate descent on strictly convex box QP",
+    "velocity_weight": 1.0
+  },
+  "pid": {
+    "anti_windup": "conditional integration",
+    "derivative": "on measured velocity",
+    "kd": 3.0,
+    "ki": 0.5,
+    "kp": 4.0
+  },
+  "sample_dt_s": 0.1
+}

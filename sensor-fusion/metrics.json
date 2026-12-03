@@ -1,0 +1,27 @@
+{
+  "delay_s": 0.2,
+  "duration_s": 12.0,
+  "encoders_hz": 20,
+  "evaluated_samples": 1201,
+  "gain_per_encoder_update": 0.15,
+  "imu_hz": 100,
+  "metrics": {
+    "aligned_fusion": {
+      "final_error_deg": 0.6826513217373749,
+      "max_abs_error_deg": 0.8014095067165447,
+      "rmse_deg": 0.44362150547644674
+    },
+    "gyro_only": {
+      "final_error_deg": 9.611740477750239,
+      "max_abs_error_deg": 9.611740477750239,
+      "rmse_deg": 5.559470002413709
+    },
+    "wrong_time_fusion": {
+      "final_error_deg": 0.5441932541134127,
+      "max_abs_error_deg": 11.992788004790931,
+      "rmse_deg": 7.070605211886768
+    }
+  },
+  "model": "synthetic differential-drive yaw only",
+  "track_m": 0.4
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="640" viewBox="0 0 1040 640" role="img" aria-labelledby="architecture-title architecture-desc">
+<title id="architecture-title">Three ROS 2 processes with an explicit proposal contract</title>
+<desc id="architecture-desc">A source publishes TwistStamped proposals at ten hertz. A guard checks frame, timestamp, ordering, numeric limits and receipt silence. It publishes a zero or accepted twist plus JSON status at a requested twenty hertz. An observer logs status changes; a CLI can inspect the output twist. No actuator, TF broadcaster or lifecycle manager is included. Each node has a separate process and single-threaded executor.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#294d64"/></marker></defs>
+<rect width="1040" height="640" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#193345">
+<text x="30" y="34" font-size="25" font-weight="bold">Separate the proposal, its admission rule, and its observation</text>
+<text x="30" y="64" font-size="18">ROS 2 Jazzy teaching package · one host · three processes · no hardware connection</text>
+<rect x="30" y="155" width="245" height="230" rx="8" fill="#edf5fa" stroke="#356d93" stroke-width="2"/>
+<text x="48" y="186" font-size="21" font-weight="bold">proposal_source</text>
+<text x="48" y="220" font-size="18">TwistStamped · 10 Hz</text>
+<text x="48" y="250" font-size="18">Fresh → old timestamp</text>
+<text x="48" y="278" font-size="18">→ silence → recovery</text>
+<text x="48" y="319" font-size="17">Owns input timestamp</text>
+<text x="48" y="347" font-size="17">and the proposed velocity</text>
+<rect x="360" y="155" width="315" height="230" rx="8" fill="#eef7f0" stroke="#367348" stroke-width="2"/>
+<text x="378" y="186" font-size="21" font-weight="bold">proposal_guard</text>
+<text x="378" y="220" font-size="18">base_link + finite values</text>
+<text x="378" y="248" font-size="18">Input age ≤ 500 ms</text>
+<text x="378" y="276" font-size="18">Receipt silence ≤ 300 ms</text>
+<text x="378" y="304" font-size="18">Ordering + velocity bounds</text>
+<text x="378" y="347" font-size="17">Invalid / expired → zero output</text>
+<rect x="760" y="155" width="250" height="230" rx="8" fill="#f5f0fa" stroke="#76568f" stroke-width="2"/>
+<text x="778" y="186" font-size="21" font-weight="bold">decision_observer</text>
+<text x="778" y="220" font-size="18">Log status changes</text>
+<text x="778" y="255" font-size="18">accepted</text>
+<text x="778" y="283" font-size="18">stale_input</text>
+<text x="778" y="311" font-size="18">input_timeout …</text>
+<text x="778" y="347" font-size="17">No command authority</text>
+<path d="M275 195H350" fill="none" stroke="#294d64" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="282" y="124" font-size="17">proposal</text>
+<text x="264" y="145" font-size="15">best effort · depth 1</text>
+<path d="M675 195H750" fill="none" stroke="#294d64" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="672" y="124" font-size="17">guard_status</text>
+<text x="664" y="145" font-size="15">reliable · depth 1</text>
+<path d="M518 385V450" fill="none" stroke="#294d64" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="534" y="419" font-size="17">accepted_twist · reliable · depth 1</text>
+<rect x="360" y="458" width="315" height="68" rx="6" fill="#f8f9fa" stroke="#607080"/>
+<text x="378" y="486" font-size="19">Inspect with ros2 topic echo</text>
+<text x="378" y="511" font-size="17">No motor driver is supplied</text>
+<text x="30" y="565" font-size="18">All topics: volatile. Guard requests a 50 ms timer; no hard scheduling bound is claimed.</text>
+<text x="30" y="594" font-size="18">Guard process failure = silence. A real downstream controller needs its own timeout.</text>
+<text x="30" y="623" font-size="17">Arrows are data interfaces. Launch starts processes; it does not certify readiness or safety.</text>
+</g></svg>

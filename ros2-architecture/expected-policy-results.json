@@ -1,0 +1,44 @@
+[
+  {
+    "scenario": "before first input",
+    "elapsed_s": 0.0,
+    "linear_x": 0.0,
+    "angular_z": 0.0,
+    "reason": "waiting_for_input"
+  },
+  {
+    "scenario": "fresh input",
+    "elapsed_s": 0.1,
+    "linear_x": 0.2,
+    "angular_z": 0.1,
+    "reason": "accepted"
+  },
+  {
+    "scenario": "old stamped input",
+    "elapsed_s": 0.2,
+    "linear_x": 0.0,
+    "angular_z": 0.0,
+    "reason": "stale_input"
+  },
+  {
+    "scenario": "fresh input recovers",
+    "elapsed_s": 0.3,
+    "linear_x": 0.2,
+    "angular_z": 0.1,
+    "reason": "accepted"
+  },
+  {
+    "scenario": "silence for 0.31 seconds",
+    "elapsed_s": 0.61,
+    "linear_x": 0.0,
+    "angular_z": 0.0,
+    "reason": "input_timeout"
+  },
+  {
+    "scenario": "fresh input after silence",
+    "elapsed_s": 0.7,
+    "linear_x": 0.2,
+    "angular_z": 0.1,
+    "reason": "accepted"
+  }
+]

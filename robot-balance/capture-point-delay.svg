@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="760" viewBox="0 0 640 760" role="img" aria-labelledby="title desc">
+<title id="title">Capture point after a push: ideal instant support versus a 200 millisecond delay</title>
+<desc id="desc">The centre of mass starts at x=0.020 metres with forward velocity 0.60 metres per second and height 0.80 metres. Its capture point is 0.191 metres, outside the current support interval from minus 0.10 to plus 0.10 metres. Holding the ZMP at zero for 200 milliseconds moves the capture point to 0.385 metres. This is a theoretical constant-height model, not a feasible footstep plan.</desc>
+<rect width="640" height="760" rx="16" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif" fill="#162c42">
+<text x="30" y="42" font-size="26" font-weight="700">After a push: where is the capture point?</text>
+<text x="30" y="74" font-size="22">Constant-height model · h = 0.80 m</text>
+<text x="30" y="111" font-size="23" font-weight="700">A. Ideal instantaneous capture</text>
+<line x1="50" y1="258" x2="585" y2="258" stroke="#526577" stroke-width="2"/>
+<rect x="70" y="249" width="180" height="18" rx="3" fill="#d3e2ef" stroke="#526577"/>
+<line x1="178.00" y1="169" x2="178.00" y2="248" stroke="#526577" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="178.00" cy="169" r="10" fill="#116b91"/>
+<text x="30" y="148" font-size="22">CoM: x = 0.020 m</text>
+<line x1="196" y1="169" x2="291" y2="169" stroke="#116b91" stroke-width="3"/>
+<path d="M281 161 L293 169 L281 177" fill="none" stroke="#116b91" stroke-width="3"/>
+<text x="307" y="177" font-size="22">v = +0.60 m/s</text>
+<line x1="332.21" y1="221" x2="332.21" y2="273" stroke="#9b3b0d" stroke-width="3"/>
+<circle cx="332.21" cy="258" r="7" fill="#9b3b0d"/>
+<text x="312.21" y="211" font-size="22" fill="#9b3b0d">Capture: +0.191 m</text>
+<g font-size="22" text-anchor="middle">
+<text x="70" y="294">−0.10</text><text x="160" y="294">0</text><text x="250" y="294">+0.10</text><text x="520" y="294">x (m)</text>
+</g>
+<text x="52" y="327" font-size="22">Current support</text>
+<text x="30" y="364" font-size="22">Horizontal scale; height is schematic.</text>
+<text x="30" y="414" font-size="23" font-weight="700">B. Waiting moves the capture point farther</text>
+<text x="30" y="446" font-size="22">During the delay: ZMP fixed at p = 0</text>
+<rect x="90" y="593" width="450" height="32" fill="#d3e2ef"/>
+<g stroke="#becbd6" stroke-width="1">
+<line x1="90" y1="497" x2="540" y2="497"/><line x1="90" y1="561" x2="540" y2="561"/>
+</g>
+<path d="M90 480 V625 H555" fill="none" stroke="#526577" stroke-width="2"/>
+<polyline points="90.00,563.77 101.25,562.69 112.50,561.59 123.75,560.47 135.00,559.33 146.25,558.17 157.50,556.99 168.75,555.79 180.00,554.56 191.25,553.32 202.50,552.05 213.75,550.77 225.00,549.45 236.25,548.12 247.50,546.76 258.75,545.38 270.00,543.97 281.25,542.54 292.50,541.09 303.75,539.60 315.00,538.10 326.25,536.56 337.50,535.00 348.75,533.41 360.00,531.79 371.25,530.15 382.50,528.47 393.75,526.76 405.00,525.03 416.25,523.26 427.50,521.47 438.75,519.64 450.00,517.78 461.25,515.88 472.50,513.96 483.75,511.99 495.00,510.00 506.25,507.97 517.50,505.90 528.75,503.80 540.00,501.66" fill="none" stroke="#9b3b0d" stroke-width="4"/>
+<circle cx="90" cy="563.77" r="6" fill="#9b3b0d"/>
+<circle cx="540" cy="501.66" r="6" fill="#9b3b0d"/>
+<g font-size="22" text-anchor="end"><text x="78" y="504">0.4</text><text x="78" y="568">0.2</text><text x="78" y="632">0</text></g>
+<text x="30" y="477" font-size="22">m</text>
+<text x="116" y="552" font-size="22">0.191 m</text>
+<text x="426" y="486" font-size="22">0.385 m</text>
+<text x="111" y="616" font-size="22">Forward support limit: +0.10 m</text>
+<g font-size="22" text-anchor="middle"><text x="90" y="656">0</text><text x="315" y="656">100</text><text x="540" y="656">200 ms</text></g>
+<text x="30" y="702" font-size="22" font-weight="700">A model calculation, not a footstep command.</text>
+<text x="30" y="733" font-size="22">No swing, friction or actuator feasibility checks.</text>
+</g></svg>
