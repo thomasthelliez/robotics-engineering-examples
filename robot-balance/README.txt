@@ -32,3 +32,11 @@ https://elib.dlr.de/79926/1/JohannesEnglsberger_HumanoidsPaper_2012.pdf
 The numerical scenario, script and SVG are original teaching artifacts.
 The SVG can be regenerated exactly by the command above. It includes a text
 description; the article also gives the numbers and limits as ordinary text.
+
+Source and reuse
+Thomas Thelliez | Example edition 2026-12-12
+https://thomasthelliez.com/blog/how-quadruped-and-humanoid-robots-stay-balanced/
+Project the capture point under a fixed-height inverted pendulum model.
+For original example code and fixtures, retain the MIT notice at
+https://github.com/thomasthelliez/robotics-engineering-examples/blob/v1.1.0/LICENSE
+Third-party material remains subject to its own terms.

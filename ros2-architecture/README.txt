@@ -149,3 +149,11 @@ Jazzy discovery scope:
 https://docs.ros.org/en/jazzy/Tutorials/Advanced/Improved-Dynamic-Discovery.html
 The official ros2/ros2_documentation jazzy-branch RST sources and rclpy jazzy
 source were inspected when docs.ros.org returned an access challenge.
+
+Source and reuse
+Thomas Thelliez | Example edition 2026-12-12
+https://thomasthelliez.com/blog/ros-2-architecture-patterns-that-scale/
+Evaluate command freshness and policy against synthetic ROS 2 inputs.
+For original example code and fixtures, retain the MIT notice at
+https://github.com/thomasthelliez/robotics-engineering-examples/blob/v1.1.0/LICENSE
+Third-party material remains subject to its own terms.

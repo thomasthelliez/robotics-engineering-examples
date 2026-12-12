@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "To cite a result, include this software reference, the example name, its parameters and the article URL."
+title: "Robotics engineering examples"
+type: software
+authors:
+  - family-names: "Thelliez"
+    given-names: "Thomas"
+    website: "https://thomasthelliez.com/"
+version: "1.1.0"
+date-released: "2026-12-12"
+repository-code: "https://github.com/thomasthelliez/robotics-engineering-examples"
+url: "https://thomasthelliez.com/blog/resources/"
+license: MIT
+keywords:
+  - robotics
+  - sensor fusion
+  - control systems
+  - calibration
+  - ROS 2
+  - UART

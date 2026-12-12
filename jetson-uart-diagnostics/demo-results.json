@@ -1,0 +1,54 @@
+{
+  "mode": "synthetic",
+  "results": [
+    {
+      "case": "usb_access_denied",
+      "device_name": "ttyACM0",
+      "transport": "USB",
+      "findings": [
+        "current_user_lacks_read_write_access",
+        "no_exact_console_match_is_not_exclusivity_proof"
+      ],
+      "hardware_validation": "not_performed",
+      "pin_mapping": "not_verified",
+      "port_opened": false
+    },
+    {
+      "case": "header_candidate_console_conflict",
+      "device_name": "ttyTHS1",
+      "transport": "unconfirmed",
+      "findings": [
+        "tty_name_does_not_identify_header_pins",
+        "selected_device_is_named_as_kernel_console"
+      ],
+      "hardware_validation": "not_performed",
+      "pin_mapping": "not_verified",
+      "port_opened": false
+    },
+    {
+      "case": "metadata_incomplete",
+      "device_name": "ttyUSB0",
+      "transport": "unconfirmed",
+      "findings": [
+        "usb_style_name_without_sysfs_confirmation",
+        "kernel_console_configuration_unknown"
+      ],
+      "hardware_validation": "not_performed",
+      "pin_mapping": "not_verified",
+      "port_opened": false
+    },
+    {
+      "case": "missing_device",
+      "device_name": "ttyTHS2",
+      "transport": "unconfirmed",
+      "findings": [
+        "device_missing_or_unreadable",
+        "tty_name_does_not_identify_header_pins",
+        "no_exact_console_match_is_not_exclusivity_proof"
+      ],
+      "hardware_validation": "not_performed",
+      "pin_mapping": "not_verified",
+      "port_opened": false
+    }
+  ]
+}

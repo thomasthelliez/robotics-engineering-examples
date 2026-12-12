@@ -1,0 +1,10 @@
+{
+  "scope": "host",
+  "architecture": "aarch64",
+  "model": "NVIDIA Jetson Orin Nano Developer Kit",
+  "os_id": "ubuntu",
+  "os_version": "22.04",
+  "l4t_version": "36.4.3",
+  "ros_distro": null,
+  "container_marker": false
+}

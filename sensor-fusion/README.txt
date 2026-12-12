@@ -86,3 +86,11 @@ PRIMARY REFERENCES (documentation checked 2026-12-03)
 These references support conventions and engineering cautions. The small
 synthetic experiment and its results are original to this tutorial; it does
 not implement or benchmark any of those software projects.
+
+Source and reuse
+Thomas Thelliez | Example edition 2026-12-12
+https://thomasthelliez.com/blog/what-is-sensor-fusion-in-robotics/
+Compare yaw errors for delayed and time-aligned measurements.
+For original example code and fixtures, retain the MIT notice at
+https://github.com/thomasthelliez/robotics-engineering-examples/blob/v1.1.0/LICENSE
+Third-party material remains subject to its own terms.

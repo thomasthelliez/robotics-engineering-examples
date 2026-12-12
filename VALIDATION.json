@@ -1,17 +1,47 @@
 {
-  "checked_at": "2026-12-03T15:21:12.862149+00:00",
+  "version": "1.1.0",
+  "checked_at": "2026-12-12",
   "python": "3.13.5",
+  "numpy": "2.3.1",
   "command": "python3 verify_examples.py",
   "status": "passed",
-  "test_count": 54,
-  "suites": {
+  "suite_count": 10,
+  "stdlib_only": {
+    "command": "python3 verify_examples.py --stdlib-only",
+    "status": "passed",
+    "suite_count": 8
+  },
+  "unittest_count": 81,
+  "unittest_suites": {
     "camera_geometry": 10,
     "capture_point": 8,
     "sensor_fusion": 8,
     "pid_mpc": 9,
-    "architecture_policy_and_static_structure": 19
+    "architecture_policy_and_static_structure": 19,
+    "jetson_uart_diagnostics": 8,
+    "isaac_ros_archived_profile": 19
   },
-  "scope": "Standard-library numerical and policy checks plus static ROS package/launch inspection. No ROS runtime, colcon build, DDS communication, physical robot, hardware or measured real-time benchmark.",
-  "reproducibility": "Camera known-answer replay, PID/MPC scenario replay and ROS policy scenario checked; ZIP content checked against original package sources.",
-  "license": "MIT for original repository contents; third-party sources only linked."
+  "additional_assertion_suites": {
+    "uart_packet_recovery": {
+      "roundtrips_and_crc_checks": 260,
+      "maximum_frame_read_splits": 86,
+      "wire_fault_cases": 867,
+      "invalid_format_cases": 8
+    },
+    "hand_eye_validation": {
+      "scenarios": 5,
+      "relative_motion_pairs_checked": 15,
+      "invalid_inputs_rejected": 7,
+      "example_json_replayed": true
+    },
+    "imu_lever_arm": {
+      "known_cases": 5,
+      "fault_cases": 3,
+      "invalid_inputs_rejected": 5,
+      "derivative_noise_sample_intervals_s": [0.01, 0.1],
+      "example_json_replayed": true
+    }
+  },
+  "scope": "Local synthetic numerical and policy checks, static ROS package inspection and fixture replay. No ROS runtime, colcon build, DDS communication, serial access, Jetson hardware, physical robot or real-time measurements.",
+  "license": "MIT for original repository contents. Third-party sources are linked separately."
 }

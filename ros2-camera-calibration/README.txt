@@ -45,3 +45,11 @@ https://github.com/ros2/common_interfaces/blob/jazzy/sensor_msgs/msg/CameraInfo.
 https://github.com/ros-infrastructure/rep/blob/master/rep-0103.rst
 https://github.com/ros2/geometry2/blob/jazzy/tf2_ros_py/tf2_ros/buffer_interface.py
 https://github.com/ros2/geometry2/blob/jazzy/tf2_geometry_msgs/src/tf2_geometry_msgs/tf2_geometry_msgs.py
+
+Source and reuse
+Thomas Thelliez | Example edition 2026-12-12
+https://thomasthelliez.com/blog/deep-dive-into-ros-2-camera-calibration-tf2-and-optical-frames/
+Project known 3D points into a camera fixture and inspect residuals.
+For original example code and fixtures, retain the MIT notice at
+https://github.com/thomasthelliez/robotics-engineering-examples/blob/v1.1.0/LICENSE
+Third-party material remains subject to its own terms.

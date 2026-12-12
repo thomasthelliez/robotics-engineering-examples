@@ -1,0 +1,10 @@
+{
+  "scope": "container",
+  "architecture": "aarch64",
+  "model": "NVIDIA Jetson Orin Nano Developer Kit",
+  "os_id": "ubuntu",
+  "os_version": "24.04",
+  "l4t_version": "36.4.3",
+  "ros_distro": "jazzy",
+  "container_marker": true
+}

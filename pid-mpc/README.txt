@@ -117,3 +117,11 @@ PRIMARY REFERENCES (checked 3 December 2026; no external code bundled)
 
 The scenario, solver, script, CSV data and SVG are original teaching artifacts.
 These references support the control concepts, not the numerical results here.
+
+Source and reuse
+Thomas Thelliez | Example edition 2026-12-12
+https://thomasthelliez.com/blog/pid-vs-mpc-in-robotics-a-practical-guide-for-ai-engineers/
+Replay the same reference on simulated PID and MPC controllers.
+For original example code and fixtures, retain the MIT notice at
+https://github.com/thomasthelliez/robotics-engineering-examples/blob/v1.1.0/LICENSE
+Third-party material remains subject to its own terms.
