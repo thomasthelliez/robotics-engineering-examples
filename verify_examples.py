@@ -14,6 +14,7 @@ CASES = [
     ('camera geometry', ['ros2-camera-calibration/camera_geometry_check.py', '--self-test'], None),
     ('capture point', ['robot-balance/capture_point_example.py', '--test'], None),
     ('sensor fusion', ['sensor-fusion/fusion_demo.py', '--self-test'], None),
+    ('encoder delay sweep', ['sensor-fusion/test_delay_sweep.py'], None),
     ('PID and MPC', ['pid-mpc/pid_mpc_demo.py', '--self-test'], None),
     ('ROS architecture policy and package structure', ['-m', 'unittest', 'discover', '-s',
       'ros2-architecture/ros2_architecture_demo/test', '-v'],

@@ -1,17 +1,17 @@
 {
-  "version": "1.1.0",
-  "checked_at": "2026-12-12",
+  "version": "1.2.0",
+  "checked_at": "2027-01-01",
   "python": "3.13.5",
   "numpy": "2.3.1",
   "command": "python3 verify_examples.py",
   "status": "passed",
-  "suite_count": 10,
+  "suite_count": 11,
   "stdlib_only": {
     "command": "python3 verify_examples.py --stdlib-only",
     "status": "passed",
-    "suite_count": 8
+    "suite_count": 9
   },
-  "unittest_count": 81,
+  "unittest_count": 87,
   "unittest_suites": {
     "camera_geometry": 10,
     "capture_point": 8,
@@ -19,7 +19,8 @@
     "pid_mpc": 9,
     "architecture_policy_and_static_structure": 19,
     "jetson_uart_diagnostics": 8,
-    "isaac_ros_archived_profile": 19
+    "isaac_ros_archived_profile": 19,
+    "sensor_fusion_delay_sweep": 6
   },
   "additional_assertion_suites": {
     "uart_packet_recovery": {
@@ -38,10 +39,29 @@
       "known_cases": 5,
       "fault_cases": 3,
       "invalid_inputs_rejected": 5,
-      "derivative_noise_sample_intervals_s": [0.01, 0.1],
+      "derivative_noise_sample_intervals_s": [
+        0.01,
+        0.1
+      ],
       "example_json_replayed": true
     }
   },
   "scope": "Local synthetic numerical and policy checks, static ROS package inspection and fixture replay. No ROS runtime, colcon build, DDS communication, serial access, Jetson hardware, physical robot or real-time measurements.",
-  "license": "MIT for original repository contents. Third-party sources are linked separately."
+  "license": "MIT for original repository contents. Third-party sources are linked separately.",
+  "delay_sweep": {
+    "command": "python3 sensor-fusion/delay_sweep.py --output-dir build/sensor-fusion",
+    "delays_ms": {
+      "first": 0,
+      "last": 300,
+      "step": 10
+    },
+    "runs": 31,
+    "samples_per_run": 1201,
+    "rmse_values_verified": 93,
+    "independent_error_model_tolerance_deg": 1e-10,
+    "sha256": {
+      "delay-comparison.csv": "b63717cafe79c032437b8cb90e55b893d12ce65522739ba4eaa2f32be2d440ee",
+      "delay-comparison.svg": "e450e344eba01c5af4c2de9147c8a5553cea38262ca3c73a8c2b9ae0f1a16c08"
+    }
+  }
 }

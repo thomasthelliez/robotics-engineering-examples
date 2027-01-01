@@ -1,10 +1,45 @@
-IMU + encoder yaw fusion: a timestamp experiment
-Thomas Thelliez — locally validated 2026-12-03
+IMU + encoder yaw fusion | Measuring the effect of encoder delay
+Thomas Thelliez | Version 1.2.0 | 1 January 2027
 
-Requires Python 3.9 or later and its standard library. No packages to install.
-Actual local interpreter and checks are recorded in the publication evidence.
+Requires Python 3.9 or later and its standard library. Run these commands
+from the directory containing the scripts. No robot, ROS or network needed.
 
-Download fusion_demo.py and run:
+COMPARE 31 DELAYS
+
+Save delay_sweep.py and fusion_demo.py together. Run one command.
+
+  python3 delay_sweep.py --output-dir build/sensor-fusion
+
+Open build/sensor-fusion/delay-comparison.svg in a browser. The adjacent
+delay-comparison.csv gives all 31 runs. Each scenario_url opens the same
+parameters in the online visualizer. Running the command again replaces
+only these two files in the chosen output directory.
+
+Each run covers the same synthetic drive over 12 seconds. The sweep changes
+only encoder arrival times, from 0 to 300 ms of delay in 10 ms increments.
+A packet arriving after 12 s cannot affect a result. The three RMSE columns
+measure yaw error across all 1,201 samples. The model uses a 100 Hz gyro,
+20 Hz encoders, +0.8 deg/s bias and 0.15 gain per encoder update.
+
+  Delay (ms)   Aligned (deg)   Stale (deg)   Gyro only (deg)
+           0           0.315         0.315             5.559
+         200           0.444         7.071             5.559
+
+At 150 ms, treating a delayed packet as current still beats the gyro alone
+on this trajectory. At 160 ms it gives a larger error. This crossover
+depends on the motion, gain and synthetic errors. It cannot establish a
+latency limit for a physical robot. The sweep uses unrounded generated
+samples. The single-run replay below uses the rounded CSV inputs, so its
+last decimal places may differ.
+
+For the regression tests, run python3 test_delay_sweep.py from the
+sensor-fusion directory in the full repository. The tests compare the
+freshly generated CSV and SVG to the included files and verify the curve
+geometry and numerical results.
+
+REPLAY THE 200 MS RUN
+
+With fusion_demo.py alone, run the following commands.
   python3 fusion_demo.py --self-test
   python3 fusion_demo.py --output-dir demo-output
 
@@ -88,9 +123,9 @@ synthetic experiment and its results are original to this tutorial; it does
 not implement or benchmark any of those software projects.
 
 Source and reuse
-Thomas Thelliez | Example edition 2026-12-12
+Thomas Thelliez | Version 1.2.0 | 1 January 2027
 https://thomasthelliez.com/blog/what-is-sensor-fusion-in-robotics/
 Compare yaw errors for delayed and time-aligned measurements.
-For original example code and fixtures, retain the MIT notice at
-https://github.com/thomasthelliez/robotics-engineering-examples/blob/v1.1.0/LICENSE
+For the original code, fixtures and charts, retain the MIT notice at
+https://github.com/thomasthelliez/robotics-engineering-examples/blob/v1.2.0/LICENSE
 Third-party material remains subject to its own terms.

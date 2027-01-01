@@ -6,14 +6,15 @@ authors:
   - family-names: "Thelliez"
     given-names: "Thomas"
     website: "https://thomasthelliez.com/"
-version: "1.1.0"
-date-released: "2026-12-12"
+version: "1.2.0"
+date-released: "2027-01-01"
 repository-code: "https://github.com/thomasthelliez/robotics-engineering-examples"
 url: "https://thomasthelliez.com/blog/resources/"
 license: MIT
 keywords:
   - robotics
   - sensor fusion
+  - encoder delay
   - control systems
   - calibration
   - ROS 2

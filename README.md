@@ -2,6 +2,20 @@
 
 Ten reproducible examples by [Thomas Thelliez](https://thomasthelliez.com/), with source files, worked inputs and tests. Use them to check a calculation, study a failure mode or reproduce a chart from the [robotics articles](https://thomasthelliez.com/blog/).
 
+## When does a delayed encoder make the estimate worse?
+
+In this 12-second simulation, treating a wheel reading as current still beats the gyro alone at 150 ms of delay. At 160 ms, the stale reading makes the estimate worse. The crossover depends on the motion and sensor errors in this example.
+
+Run the following command at the repository root with Python 3.9 or later. It uses only the standard library and writes both files under `build/sensor-fusion/`.
+
+```bash
+python3 sensor-fusion/delay_sweep.py --output-dir build/sensor-fusion
+```
+
+![Simulated heading RMSE over 31 encoder delays. At 200 ms, the aligned estimate has 0.444 degrees of error, the stale estimate 7.071 degrees and the gyro alone 5.559 degrees.](sensor-fusion/delay-comparison.svg)
+
+The [CSV](sensor-fusion/delay-comparison.csv) links each of the 31 runs to its browser settings. To reproduce the [200 ms example](https://thomasthelliez.com/blog/what-is-sensor-fusion-in-robotics/#fusion-delay-comparison), compare the moment each reading was acquired with the moment it reached the estimator. See the [experiment notes](sensor-fusion/README.txt) for assumptions and units.
+
 ## Try a model in your browser
 
 Each simulator opens with the same numerical example as the corresponding Python script. Adjust the settings and copy the scenario link to share your run. The CSV and SVG exports include source attribution.
@@ -27,14 +41,14 @@ Each simulator opens with the same numerical example as the corresponding Python
 
 ## Run the examples locally
 
-From the repository root, start with the balance example or run all eight standard-library suites.
+From the repository root, start with the balance example or run the nine standard-library suites covering eight examples.
 
 ```bash
 python3 robot-balance/capture_point_example.py
 python3 verify_examples.py --stdlib-only
 ```
 
-The hand-eye and IMU examples use NumPy. To run all ten suites in a dedicated environment with Python 3.13 on Linux or macOS, use the commands below.
+The hand-eye and IMU examples use NumPy. To run all eleven suites covering ten examples in a dedicated environment with Python 3.13 on Linux or macOS, use the commands below.
 
 ```bash
 python3.13 -m venv .venv
@@ -44,7 +58,7 @@ python3.13 -m venv .venv
 
 Run with assertions enabled. Once the dependencies are installed, the verification script works offline. The receiver writes its report in a temporary directory. The ROS 2 Jazzy runtime procedure in the architecture example requires its own setup.
 
-[VALIDATION.json](VALIDATION.json) records the local checks for v1.1.0. Their scope is synthetic data, numerical logic and static package inspection. They do not establish ROS integration, hardware performance, real-time guarantees or device compatibility.
+[VALIDATION.json](VALIDATION.json) records the local checks for v1.2.0. The delay sweep checks all 93 RMSE values against an independent error calculation and regenerates the CSV and SVG in a temporary directory. These tests cover synthetic data, numerical logic and static package inspection. They do not establish ROS integration, hardware performance, real-time guarantees or device compatibility.
 
 ## Reuse and citation
 
@@ -52,4 +66,8 @@ Original code, fixtures, charts and documentation in this repository are availab
 
 To cite an experiment, include the example name, release tag or commit, parameters and article URL. [CITATION.cff](CITATION.cff) provides machine-readable citation metadata for the repository.
 
-**v1.1.0 · 12 December 2026** adds hand-eye validation, IMU lever-arm compensation, Jetson UART diagnostics, packet recovery and Isaac ROS fixtures to the [five original examples in v1.0.0](https://github.com/thomasthelliez/robotics-engineering-examples/tree/v1.0.0).
+## Release history
+
+**v1.2.0 · 1 January 2027** extends the sensor fusion example with a 31-run encoder delay sweep, a chart, a CSV and six new checks. The single-run example is unchanged.
+
+**v1.1.0 · 12 December 2026** added hand-eye validation, IMU lever-arm compensation, Jetson UART diagnostics, packet recovery and Isaac ROS fixtures to the [five original examples in v1.0.0](https://github.com/thomasthelliez/robotics-engineering-examples/tree/v1.0.0).

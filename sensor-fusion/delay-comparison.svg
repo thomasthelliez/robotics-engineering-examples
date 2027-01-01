@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="600" viewBox="0 0 912 600" role="img" aria-labelledby="title desc">
+<title id="title">How encoder delay changes heading error</title>
+<desc id="desc">Thomas Thelliez, Sensor Fusion Visualizer, model v1. After 200 milliseconds of encoder delay, simulated yaw RMSE is 7.071 degrees for stale fusion, 5.559 for gyro alone and 0.444 for aligned fusion. Each point covers 12 seconds of synthetic data, with a 100 Hz gyro, 20 Hz encoders, gyro bias of +0.8 degrees per second, gain 0.15 and no wheel slip.</desc>
+<rect width="912" height="600" rx="14" fill="#f5f8fa"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#122e43">
+<text x="34" y="46" font-size="32" font-weight="bold">How encoder delay changes heading error</text>
+<text x="34" y="80" font-size="21">Yaw RMSE (degrees) over 12 s of simulated motion</text>
+<rect x="72" y="110" width="600" height="336" fill="#fff"/>
+<rect x="692" y="110" width="192" height="336" rx="12" fill="#e5edf2"/>
+<text x="788" y="147" font-size="24" font-weight="bold" text-anchor="middle">At 200 ms</text>
+<path d="M72 446H672" stroke="#cfdae2" stroke-width="1.5"/>
+<text x="56" y="453" text-anchor="end" font-size="20">0</text>
+<path d="M72 390H672" stroke="#cfdae2" stroke-width="1.5"/>
+<text x="56" y="397" text-anchor="end" font-size="20">2</text>
+<path d="M72 334H672" stroke="#cfdae2" stroke-width="1.5"/>
+<text x="56" y="341" text-anchor="end" font-size="20">4</text>
+<path d="M72 278H672" stroke="#cfdae2" stroke-width="1.5"/>
+<text x="56" y="285" text-anchor="end" font-size="20">6</text>
+<path d="M72 222H672" stroke="#cfdae2" stroke-width="1.5"/>
+<text x="56" y="229" text-anchor="end" font-size="20">8</text>
+<path d="M72 166H672" stroke="#cfdae2" stroke-width="1.5"/>
+<text x="56" y="173" text-anchor="end" font-size="20">10</text>
+<path d="M72 110H672" stroke="#cfdae2" stroke-width="1.5"/>
+<text x="56" y="117" text-anchor="end" font-size="20">12</text>
+<path d="M72 110V446" stroke="#d7e4eb" stroke-width="1"/>
+<text x="72" y="474" font-size="20" text-anchor="middle" font-weight="normal">0</text>
+<path d="M172 110V446" stroke="#d7e4eb" stroke-width="1"/>
+<text x="172" y="474" font-size="20" text-anchor="middle" font-weight="normal">50</text>
+<path d="M272 110V446" stroke="#d7e4eb" stroke-width="1"/>
+<text x="272" y="474" font-size="20" text-anchor="middle" font-weight="normal">100</text>
+<path d="M372 110V446" stroke="#d7e4eb" stroke-width="1"/>
+<text x="372" y="474" font-size="20" text-anchor="middle" font-weight="normal">150</text>
+<path d="M472 110V446" stroke="#53657d" stroke-width="2" stroke-dasharray="5 6"/>
+<text x="472" y="474" font-size="20" text-anchor="middle" font-weight="bold">200</text>
+<path d="M572 110V446" stroke="#d7e4eb" stroke-width="1"/>
+<text x="572" y="474" font-size="20" text-anchor="middle" font-weight="normal">250</text>
+<path d="M672 110V446" stroke="#d7e4eb" stroke-width="1"/>
+<text x="672" y="474" font-size="20" text-anchor="middle" font-weight="normal">300</text>
+<polyline points="72,437.169 92,433.290 112,424.957 132,415.637 152,406.016 172,396.267 192,386.465 212,376.622 232,366.755 252,356.870 272,346.973 292,337.092 312,327.201 332,317.301 352,307.395 372,297.484 392,287.605 412,277.718 432,267.825 452,257.926 472,248.023 492,238.163 512,228.295 532,218.421 552,208.541 572,198.655 592,188.822 612,178.980 632,169.131 652,159.276 672,149.414" fill="none" stroke="#ac3b24" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 7"/>
+<circle cx="472" cy="248.023" r="7" stroke="#fff" stroke-width="2.5" fill="#ac3b24"/>
+<g fill="#ac3b24"><text x="709" y="187" font-size="21">Stale fusion</text><text x="709" y="223" font-size="29" font-weight="bold">7.071°</text></g>
+<path d="M828 213h38" stroke-width="4" stroke-linecap="round" stroke="#ac3b24" stroke-dasharray="12 7"/>
+<polyline points="72,290.335 92,290.335 112,290.335 132,290.335 152,290.335 172,290.335 192,290.335 212,290.335 232,290.335 252,290.335 272,290.335 292,290.335 312,290.335 332,290.335 352,290.335 372,290.335 392,290.335 412,290.335 432,290.335 452,290.335 472,290.335 492,290.335 512,290.335 532,290.335 552,290.335 572,290.335 592,290.335 612,290.335 632,290.335 652,290.335 672,290.335" fill="none" stroke="#59677a" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 8"/>
+<circle cx="472" cy="290.335" r="7" stroke="#fff" stroke-width="2.5" fill="#59677a"/>
+<g fill="#59677a"><text x="709" y="276" font-size="21">Gyro only</text><text x="709" y="312" font-size="29" font-weight="bold">5.559°</text></g>
+<path d="M828 302h38" stroke-width="4" stroke-linecap="round" stroke="#59677a" stroke-dasharray="2 8"/>
+<polyline points="72,437.169 92,436.998 112,436.829 132,436.658 152,436.485 172,436.310 192,436.133 212,435.958 232,435.782 252,435.604 272,435.424 292,435.244 312,435.063 332,434.881 352,434.699 372,434.514 392,434.329 412,434.143 432,433.956 452,433.768 472,433.579 492,433.389 512,433.197 532,433.004 552,432.810 572,432.616 592,432.421 612,432.224 632,432.026 652,431.827 672,431.628" fill="none" stroke="#0b629c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="472" cy="433.579" r="7" stroke="#fff" stroke-width="2.5" fill="#0b629c"/>
+<g fill="#0b629c"><text x="709" y="365" font-size="21">Aligned fusion</text><text x="709" y="401" font-size="29" font-weight="bold">0.444°</text></g>
+<path d="M828 391h38" stroke-width="4" stroke-linecap="round" stroke="#0b629c"/>
+<text x="372" y="506" font-size="22" text-anchor="middle">Encoder delay (ms)</text>
+<text x="34" y="545" font-size="19">100 Hz gyro · +0.8°/s bias · 20 Hz encoders · 0.15 gain · No wheel slip</text>
+<a href="https://thomasthelliez.com/blog/resources/sensor-fusion-visualizer/"><text x="34" y="578" fill="#225c73" font-size="17">Thomas Thelliez · Model v1 · thomasthelliez.com/blog/resources/sensor-fusion-visualizer/</text></a>
+</g></svg>
